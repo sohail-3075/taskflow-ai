@@ -1,16 +1,35 @@
-# React + Vite
+# ⚡ TaskFlow AI - Responsive SaaS Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, highly performant, and fully responsive SaaS Landing Page built with **React** and **Tailwind CSS v4** to showcase task automation.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+* **Live Deployment Link:** [taskflow-bysohail.netlify.app]
+* **Walking Video (LinkedIn):** [Insert Your LinkedIn Post Link Here]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Framework Choice & Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React.js**: Chosen for its fast, modular, and component-based structure. It allows easy updates, clean state management, and reusable UI structures.
+- **Tailwind CSS v4 (Latest)**: Used for its modern compiler speed, seamless `@import "tailwindcss"` engine, and rapid utility-first utility classes to guarantee perfect mobile, tablet, and desktop responsiveness.
+- **Lucide React**: Integrated for lightweight, highly customizable, scalable vector (SVG) icons.
+- **Vite**: The build tool of choice for instantaneous Hot Module Replacement (HMR) and insanely fast compilation.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🏗️ Reusable Component Architecture
+
+To demonstrate frontend best practices, the layout is divided into completely independent, modular components:
+1. `Navbar.jsx`: Smooth scroll triggers for desktop and mobile slide-out hamburger navigation.
+2. `Hero.jsx`: High-impact marketing block with visual gradient typography, glow backdrops, and primary active CTAs.
+3. `Features.jsx`: Dynamically mapped grid utilizing reusable layout patterns for six core utility points.
+4. `Pricing.jsx`: Tiered service structures offering customized triggers for different client plans (Free, Pro, Enterprise).
+5. `Footer.jsx`: End-of-page quick links and simple copyright tracking.
+
+---
+
+## ⚙️ How to Run Locally
+
+### 1. Clone the repository
+```bash
+git clone     https://github.com/sohail-3075/taskflow-ai.git
